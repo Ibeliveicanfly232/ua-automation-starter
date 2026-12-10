@@ -1,0 +1,35 @@
+# Daily run on GitHub Actions.
+#
+# Use this ONLY in a private repository: the job log contains your spend numbers,
+# and logs of public repositories are visible to everyone.
+#
+# To enable: copy this file to .github/workflows/daily.yml and add the secrets
+# under Settings -> Secrets and variables -> Actions.
+name: UA daily
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # every day at 06:00 UTC
+  workflow_dispatch: # lets you start a run by hand
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+      META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Step 1. Report
+        run: python step1_report.py
+      - name: Step 2. Alerts
+        run: python step2_alerts.py
+      - name: Step 3. Pause rules (dry-run)
+        # Add --apply only after the dry-run list has looked right for a week.
+        run: python step3_rules.py

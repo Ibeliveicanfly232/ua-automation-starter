@@ -1,0 +1,1103 @@
+{
+ "data": [
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000001",
+   "ad_name": "video_gameplay_v3",
+   "spend": "58.07",
+   "impressions": "11614",
+   "date_start": "2026-12-03",
+   "date_stop": "2026-12-03",
+   "inline_link_clicks": "162",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "162"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "39"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000001",
+   "ad_name": "video_gameplay_v3",
+   "spend": "61.07",
+   "impressions": "12214",
+   "date_start": "2026-12-04",
+   "date_stop": "2026-12-04",
+   "inline_link_clicks": "170",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "170"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "41"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000001",
+   "ad_name": "video_gameplay_v3",
+   "spend": "60.07",
+   "impressions": "12014",
+   "date_start": "2026-12-05",
+   "date_stop": "2026-12-05",
+   "inline_link_clicks": "168",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "168"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "40"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000001",
+   "ad_name": "video_gameplay_v3",
+   "spend": "63.07",
+   "impressions": "12614",
+   "date_start": "2026-12-06",
+   "date_stop": "2026-12-06",
+   "inline_link_clicks": "176",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "176"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "42"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000001",
+   "ad_name": "video_gameplay_v3",
+   "spend": "59.07",
+   "impressions": "11814",
+   "date_start": "2026-12-07",
+   "date_stop": "2026-12-07",
+   "inline_link_clicks": "165",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "165"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "39"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000001",
+   "ad_name": "video_gameplay_v3",
+   "spend": "62.07",
+   "impressions": "12414",
+   "date_start": "2026-12-08",
+   "date_stop": "2026-12-08",
+   "inline_link_clicks": "173",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "173"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "41"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000001",
+   "ad_name": "video_gameplay_v3",
+   "spend": "150.07",
+   "impressions": "30014",
+   "date_start": "2026-12-09",
+   "date_stop": "2026-12-09",
+   "inline_link_clicks": "420",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "420"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "100"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000002",
+   "ad_name": "video_fail_hook_v1",
+   "spend": "40.04",
+   "impressions": "8008",
+   "date_start": "2026-12-03",
+   "date_stop": "2026-12-03",
+   "inline_link_clicks": "88",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "88"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000002",
+   "ad_name": "video_fail_hook_v1",
+   "spend": "42.04",
+   "impressions": "8408",
+   "date_start": "2026-12-04",
+   "date_stop": "2026-12-04",
+   "inline_link_clicks": "92",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "92"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000002",
+   "ad_name": "video_fail_hook_v1",
+   "spend": "39.04",
+   "impressions": "7808",
+   "date_start": "2026-12-05",
+   "date_stop": "2026-12-05",
+   "inline_link_clicks": "85",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "85"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000002",
+   "ad_name": "video_fail_hook_v1",
+   "spend": "41.04",
+   "impressions": "8208",
+   "date_start": "2026-12-06",
+   "date_stop": "2026-12-06",
+   "inline_link_clicks": "90",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "90"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000002",
+   "ad_name": "video_fail_hook_v1",
+   "spend": "40.04",
+   "impressions": "8008",
+   "date_start": "2026-12-07",
+   "date_stop": "2026-12-07",
+   "inline_link_clicks": "88",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "88"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000002",
+   "ad_name": "video_fail_hook_v1",
+   "spend": "43.04",
+   "impressions": "8608",
+   "date_start": "2026-12-08",
+   "date_stop": "2026-12-08",
+   "inline_link_clicks": "94",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "94"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000002",
+   "ad_name": "video_fail_hook_v1",
+   "spend": "60.04",
+   "impressions": "12008",
+   "date_start": "2026-12-09",
+   "date_stop": "2026-12-09",
+   "inline_link_clicks": "132",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "132"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "29"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000003",
+   "ad_name": "playable_merge_v2",
+   "spend": "35.01",
+   "impressions": "7002",
+   "date_start": "2026-12-03",
+   "date_stop": "2026-12-03",
+   "inline_link_clicks": "42",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "42"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000003",
+   "ad_name": "playable_merge_v2",
+   "spend": "35.01",
+   "impressions": "7002",
+   "date_start": "2026-12-04",
+   "date_stop": "2026-12-04",
+   "inline_link_clicks": "42",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "42"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000003",
+   "ad_name": "playable_merge_v2",
+   "spend": "35.01",
+   "impressions": "7002",
+   "date_start": "2026-12-05",
+   "date_stop": "2026-12-05",
+   "inline_link_clicks": "42",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "42"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000003",
+   "ad_name": "playable_merge_v2",
+   "spend": "35.01",
+   "impressions": "7002",
+   "date_start": "2026-12-06",
+   "date_stop": "2026-12-06",
+   "inline_link_clicks": "42",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "42"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000003",
+   "ad_name": "playable_merge_v2",
+   "spend": "35.01",
+   "impressions": "7002",
+   "date_start": "2026-12-07",
+   "date_stop": "2026-12-07",
+   "inline_link_clicks": "42",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "42"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000003",
+   "ad_name": "playable_merge_v2",
+   "spend": "35.01",
+   "impressions": "7002",
+   "date_start": "2026-12-08",
+   "date_stop": "2026-12-08",
+   "inline_link_clicks": "42",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "42"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000003",
+   "ad_name": "playable_merge_v2",
+   "spend": "35.01",
+   "impressions": "7002",
+   "date_start": "2026-12-09",
+   "date_stop": "2026-12-09",
+   "inline_link_clicks": "42",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "42"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000004",
+   "ad_name": "static_offer_v5",
+   "spend": "6.08",
+   "impressions": "1216",
+   "date_start": "2026-12-06",
+   "date_stop": "2026-12-06",
+   "inline_link_clicks": "3",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000004",
+   "ad_name": "static_offer_v5",
+   "spend": "7.08",
+   "impressions": "1416",
+   "date_start": "2026-12-07",
+   "date_stop": "2026-12-07",
+   "inline_link_clicks": "4",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000004",
+   "ad_name": "static_offer_v5",
+   "spend": "6.08",
+   "impressions": "1216",
+   "date_start": "2026-12-08",
+   "date_stop": "2026-12-08",
+   "inline_link_clicks": "3",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000004",
+   "ad_name": "static_offer_v5",
+   "spend": "7.08",
+   "impressions": "1416",
+   "date_start": "2026-12-09",
+   "date_stop": "2026-12-09",
+   "inline_link_clicks": "4",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000005",
+   "ad_name": "video_ugc_v7",
+   "spend": "8.05",
+   "impressions": "1610",
+   "date_start": "2026-12-09",
+   "date_stop": "2026-12-09",
+   "inline_link_clicks": "14",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000006",
+   "ad_name": "[keep] brand_video_v1",
+   "spend": "20.02",
+   "impressions": "4004",
+   "date_start": "2026-12-03",
+   "date_stop": "2026-12-03",
+   "inline_link_clicks": "20",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "20"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000006",
+   "ad_name": "[keep] brand_video_v1",
+   "spend": "20.02",
+   "impressions": "4004",
+   "date_start": "2026-12-04",
+   "date_stop": "2026-12-04",
+   "inline_link_clicks": "20",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "20"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000006",
+   "ad_name": "[keep] brand_video_v1",
+   "spend": "20.02",
+   "impressions": "4004",
+   "date_start": "2026-12-05",
+   "date_stop": "2026-12-05",
+   "inline_link_clicks": "20",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "20"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000006",
+   "ad_name": "[keep] brand_video_v1",
+   "spend": "20.02",
+   "impressions": "4004",
+   "date_start": "2026-12-06",
+   "date_stop": "2026-12-06",
+   "inline_link_clicks": "20",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "20"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000006",
+   "ad_name": "[keep] brand_video_v1",
+   "spend": "20.02",
+   "impressions": "4004",
+   "date_start": "2026-12-07",
+   "date_stop": "2026-12-07",
+   "inline_link_clicks": "20",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "20"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000006",
+   "ad_name": "[keep] brand_video_v1",
+   "spend": "20.02",
+   "impressions": "4004",
+   "date_start": "2026-12-08",
+   "date_stop": "2026-12-08",
+   "inline_link_clicks": "20",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "20"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000006",
+   "ad_name": "[keep] brand_video_v1",
+   "spend": "20.02",
+   "impressions": "4004",
+   "date_start": "2026-12-09",
+   "date_stop": "2026-12-09",
+   "inline_link_clicks": "20",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "20"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000007",
+   "ad_name": "video_asmr_v2",
+   "spend": "30.09",
+   "impressions": "6018",
+   "date_start": "2026-12-03",
+   "date_stop": "2026-12-03",
+   "inline_link_clicks": "48",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "48"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000007",
+   "ad_name": "video_asmr_v2",
+   "spend": "30.09",
+   "impressions": "6018",
+   "date_start": "2026-12-04",
+   "date_stop": "2026-12-04",
+   "inline_link_clicks": "48",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "48"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000007",
+   "ad_name": "video_asmr_v2",
+   "spend": "30.09",
+   "impressions": "6018",
+   "date_start": "2026-12-05",
+   "date_stop": "2026-12-05",
+   "inline_link_clicks": "48",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "48"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000007",
+   "ad_name": "video_asmr_v2",
+   "spend": "30.09",
+   "impressions": "6018",
+   "date_start": "2026-12-06",
+   "date_stop": "2026-12-06",
+   "inline_link_clicks": "48",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "48"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000007",
+   "ad_name": "video_asmr_v2",
+   "spend": "30.09",
+   "impressions": "6018",
+   "date_start": "2026-12-07",
+   "date_stop": "2026-12-07",
+   "inline_link_clicks": "48",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "48"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000007",
+   "ad_name": "video_asmr_v2",
+   "spend": "30.09",
+   "impressions": "6018",
+   "date_start": "2026-12-08",
+   "date_stop": "2026-12-08",
+   "inline_link_clicks": "48",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "48"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000007",
+   "ad_name": "video_asmr_v2",
+   "spend": "30.09",
+   "impressions": "6018",
+   "date_start": "2026-12-09",
+   "date_stop": "2026-12-09",
+   "inline_link_clicks": "48",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "48"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000008",
+   "ad_name": "static_meme_v9",
+   "spend": "15.06",
+   "impressions": "3012",
+   "date_start": "2026-12-03",
+   "date_stop": "2026-12-03",
+   "inline_link_clicks": "36",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "36"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000008",
+   "ad_name": "static_meme_v9",
+   "spend": "15.06",
+   "impressions": "3012",
+   "date_start": "2026-12-04",
+   "date_stop": "2026-12-04",
+   "inline_link_clicks": "36",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "36"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000008",
+   "ad_name": "static_meme_v9",
+   "spend": "15.06",
+   "impressions": "3012",
+   "date_start": "2026-12-05",
+   "date_stop": "2026-12-05",
+   "inline_link_clicks": "36",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "36"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000008",
+   "ad_name": "static_meme_v9",
+   "spend": "15.06",
+   "impressions": "3012",
+   "date_start": "2026-12-06",
+   "date_stop": "2026-12-06",
+   "inline_link_clicks": "36",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "36"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000008",
+   "ad_name": "static_meme_v9",
+   "spend": "15.06",
+   "impressions": "3012",
+   "date_start": "2026-12-07",
+   "date_stop": "2026-12-07",
+   "inline_link_clicks": "36",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "36"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000008",
+   "ad_name": "static_meme_v9",
+   "spend": "15.06",
+   "impressions": "3012",
+   "date_start": "2026-12-08",
+   "date_stop": "2026-12-08",
+   "inline_link_clicks": "36",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "36"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000002",
+   "campaign_name": "US_iOS_Installs_LAL",
+   "adset_id": "120220000000002",
+   "adset_name": "lal_1pct_payers",
+   "ad_id": "120230000000008",
+   "ad_name": "static_meme_v9",
+   "spend": "15.06",
+   "impressions": "3012",
+   "date_start": "2026-12-09",
+   "date_stop": "2026-12-09",
+   "inline_link_clicks": "36",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "36"
+    },
+    {
+     "action_type": "mobile_app_install",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000009",
+   "ad_name": "static_old_v1",
+   "spend": "12.03",
+   "impressions": "2406",
+   "date_start": "2026-12-03",
+   "date_stop": "2026-12-03",
+   "inline_link_clicks": "4",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "campaign_id": "120210000000001",
+   "campaign_name": "US_Android_Installs_Broad",
+   "adset_id": "120220000000001",
+   "adset_name": "broad_18-44",
+   "ad_id": "120230000000009",
+   "ad_name": "static_old_v1",
+   "spend": "12.03",
+   "impressions": "2406",
+   "date_start": "2026-12-04",
+   "date_stop": "2026-12-04",
+   "inline_link_clicks": "4",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "4"
+    }
+   ]
+  }
+ ]
+}
